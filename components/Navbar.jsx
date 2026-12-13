@@ -20,6 +20,11 @@ const solutions = [
     href: "/solutions/academia",
     description: "Formation et montée en compétences",
   },
+  { 
+    name: "Worksinc",
+    href: "/solutions/worksinc",
+    description: "Plate-forme de partage d'information",
+  },
 ];
 
 const mainLinks = [
