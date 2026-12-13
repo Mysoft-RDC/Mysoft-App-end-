@@ -5,6 +5,8 @@ export default function robots() {
       allow: "/",
     },
 
-    sitemap: "https://mysft.site/sitemap.xml",
+    sitemap: "https://www.mysoft-inc.com/sitemap.xml",
+    host: "https://www.mysoft-inc.com",
   };
 }
+
