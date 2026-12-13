@@ -101,8 +101,8 @@ export default function AboutPage() {
 
           <div className="space-y-6 text-lg leading-8 text-base-content/65">
             <p>
-              Mysoft est née de la volonté de deux étudiants de l'Université
-              Protestante au Congo de contribuer à la digitalisation des
+              Mysoft est née de la volonté de deux entrepreneurs
+              de contribuer à la digitalisation des
               services publics et, plus largement, à la transformation
               numérique.
             </p>
