@@ -5,7 +5,7 @@ import { fetchPublished } from "@/lib/content";
 export const dynamic = "force-dynamic";
 
 export default async function sitemap() {
-  const baseUrl = "https://mysft.site";
+  const baseUrl = "https://www.mysoft-inc.com";
 
   // Contenu publié depuis l'administration (vide si Convex est indisponible).
   const projects = await fetchPublished(api.projects.listPublished);
