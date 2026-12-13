@@ -10,11 +10,16 @@ export const metadata = {
     default: "Mysoft — Solutions technologiques",
     template: "%s | Mysoft",
   },
+
+  
   icons: { 
     icon: "/favicon.icon.jpeg",
     apple:"/favicon.icon.jpeg",
   },
-   
+  
+  verification:{  google : "vSK0dufzwwxTStjj8LWb75Epb0US64eZ3BUTzb22iG0" ,
+                  other : "F4A7431F8CB956F8EEF4F419017ECCA6" ,},
+  
   description:
     "Mysoft est une startup technologique basée à Kinshasa, en RDC, qui conçoit des solutions et services numériques.",
 
