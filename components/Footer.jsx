@@ -6,7 +6,7 @@ export default async function Footer() {
   // Coordonnées modifiables depuis Administration > Paramètres ; valeurs actuelles par défaut.
   const settings = await fetchSettings(api.settings.getPublic);
   const phone = settings.phone || "+243 851 193 495";
-  const email = settings.contactEmail || "contact.mysoft@mysft.site";
+  const email = settings.contactEmail || "contactmysoft@mysft.site";
 
   return (
     <footer className="border-t border-base-300 bg-base-100">
@@ -47,6 +47,9 @@ export default async function Footer() {
                 <Link href="/solutions/academia" className="hover:text-base-content">
                   Mysoft Academia
                 </Link>
+                 <li>
+                    <Link href="https://works-inc.mysoft-inc.com/" className="hover:text-base-content">
+                     Works
               </li>
             </ul>
           </div>
