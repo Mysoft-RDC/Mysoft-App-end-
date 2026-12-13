@@ -10,7 +10,11 @@ export const metadata = {
     default: "Mysoft — Solutions technologiques",
     template: "%s | Mysoft",
   },
-
+  icons: { 
+    icon: "/favicon.icon.jpeg",
+    apple:"/favicon.icon.jpeg",
+  },
+   
   description:
     "Mysoft est une startup technologique basée à Kinshasa, en RDC, qui conçoit des solutions et services numériques.",
 
