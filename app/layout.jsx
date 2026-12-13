@@ -35,7 +35,7 @@ export const metadata = {
     title: "Mysoft — Solutions technologiques",
     description:
       "Nous concevons des solutions technologiques pour accélérer la transformation numérique.",
-    url: "https://mysft.site",
+    url: "https://www.mysoft-inc.com",
     siteName: "Mysoft",
     locale: "fr_CD",
     type: "website",
