@@ -4,7 +4,7 @@ import Footer from "@/components/Footer";
 import ConvexClientProvider from "@/components/ConvexClientProvider";
 import CookieConsent from "@/components/CookieConsent";
 export const metadata = {
-  metadataBase: new URL("https://mysft.site"),
+  metadataBase: new URL("https://www.mysoft-inc.com"),
 
   title: {
     default: "Mysoft — Solutions technologiques",
