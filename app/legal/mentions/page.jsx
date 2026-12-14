@@ -93,7 +93,7 @@ export default async function LegalNoticePage() {
           <li><strong>Type d'hébergement :</strong> Cloud Hosting.</li>
         </ul>
       </LegalSection>
-```
+
 
         <LegalSection title="3. Propriété intellectuelle">
           <p>
