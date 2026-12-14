@@ -50,6 +50,7 @@ export default async function Footer() {
                  <li>
                     <Link href="https://works-inc.mysoft-inc.com/" className="hover:text-base-content">
                      Works
+                    </Link>
               </li>
             </ul>
           </div>
