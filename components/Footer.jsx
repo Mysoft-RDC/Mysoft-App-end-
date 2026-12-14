@@ -1,3 +1,4 @@
+
 import Link from "next/link";
 import { api } from "../convex/_generated/api";
 import { fetchSettings } from "@/lib/content";
@@ -47,10 +48,12 @@ export default async function Footer() {
                 <Link href="/solutions/academia" className="hover:text-base-content">
                   Mysoft Academia
                 </Link>
-                 <li>
-                    <Link href="https://works-inc.mysoft-inc.com/" className="hover:text-base-content">
-                     Works
-                    </Link>
+              </li>
+
+              <li>
+                <Link href="https://works-inc.mysoft-inc.com/" className="hover:text-base-content">
+                  Works
+                </Link>
               </li>
             </ul>
           </div>
@@ -150,3 +153,4 @@ export default async function Footer() {
     </footer>
   );
 }
+```
