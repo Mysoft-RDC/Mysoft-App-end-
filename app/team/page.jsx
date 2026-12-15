@@ -127,29 +127,8 @@ export default async function TeamPage() {
       {/* =========================
           FONDATEURS
       ========================= */}
-      <section className="mx-auto max-w-7xl px-6 py-24 lg:px-8">
-        <div>
-          <span className="text-sm font-bold uppercase tracking-[0.2em] text-base-content/40">
-            Fondateurs
-          </span>
+     
 
-          <h2 className="mt-5 text-4xl font-black md:text-5xl">
-            À l'origine de Mysoft.
-          </h2>
-
-          <p className="mt-6 max-w-2xl text-lg leading-8 text-base-content/60">
-            Deux étudiants de l'Université Protestante au Congo à l'origine
-            de l'idée qui a donné naissance à Mysoft.
-          </p>
-        </div>
-
-        <div className="mt-12 rounded-[2rem] border border-dashed border-base-300 bg-base-200/40 p-8 md:p-10">
-          <h3 className="text-2xl font-black">Profils des fondateurs à compléter</h3>
-          <p className="mt-4 max-w-2xl leading-7 text-base-content/60">
-            Les noms, biographies, photos et liens professionnels des fondateurs n’ont pas été fournis dans les contenus disponibles. Ils seront ajoutés après validation par Mysoft.
-          </p>
-        </div>
-      </section>
 
       {/* =========================
           ÉQUIPE
