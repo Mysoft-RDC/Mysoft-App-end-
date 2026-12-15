@@ -230,14 +230,31 @@ async function handleSubmit(event) {
             {/* SOCIAL — liens à renseigner avant publication */}
             <div className="mt-10">
 
-              <p className="text-sm font-semibold">
-                Retrouvez également Mysoft
-              </p>
-
-              <p className="mt-3 text-sm leading-6 text-base-content/55">
-                Les liens officiels des réseaux sociaux seront ajoutés après
-                validation. Aucun lien non vérifié n’est affiché.
-              </p>
+                  <p className="text-sm font-semibold">
+                    Suivez Mysoft
+                  </p>
+    
+                  <p className="mt-3 text-sm leading-6 text-base-content/55">
+                    Retrouvez nos actualités et nos projets sur nos réseaux officiels.
+                  </p>
+                     <div className="mt-4 flex flex-wrap gap-2">
+                         {[  
+                            { nom: "WhatsApp", url: "https://whatsapp.com/channel/0029VbD4Xp5Bqbr5gcWJtO2D" },
+                            { nom: "Instagram", url: "https://www.instagram.com/mysoftstartup" },
+                            { nom: "Facebook", url: "https://www.facebook.com/share/1F7MWXKm4P/" },
+                            { nom: "LinkedIn", url: "https://www.linkedin.com/company/mysoft-cd/" },
+                              ].map((reseau) => (
+                           <a
+                              key={reseau.nom}
+                              href={reseau.url}
+                              target="_blank"
+                              rel="noopener noreferrer"
+                              className="btn btn-outline btn-sm"
+                              >
+                              {reseau.nom}
+                            </a>
+                            ))}
+                      </div>
 
             </div>
 
