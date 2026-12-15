@@ -95,7 +95,7 @@ export default function AboutPage() {
             </span>
 
             <h2 className="mt-5 text-4xl font-black tracking-tight md:text-5xl">
-              Une idée née sur les bancs de l'UPC.
+              À l’origine de Mysoft, une ambition
             </h2>
           </div>
 
