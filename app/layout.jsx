@@ -14,6 +14,7 @@ export const metadata = {
   
   icons: { 
     icon: "/LOGO FINGER.png",
+    shortcut: "/LOGO FINGER.png",
     apple:"/LOGO FINGER.png",
   },
   
