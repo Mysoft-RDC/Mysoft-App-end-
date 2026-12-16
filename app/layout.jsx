@@ -13,8 +13,8 @@ export const metadata = {
 
   
   icons: { 
-    icon: "/favicon.icon.jpeg",
-    apple:"/favicon.icon.jpeg",
+    icon: "/LOGO FINGER.png",
+    apple:"/LOGO FINGER.png",
   },
   
   verification:{  google : "vSK0dufzwwxTStjj8LWb75Epb0US64eZ3BUTzb22iG0" ,
