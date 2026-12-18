@@ -46,6 +46,22 @@ export const metadata = {
   title: "Réalisations et projets",
   description:
     "Découvrez les projets et réalisations technologiques de Mysoft.",
+  alternates: { canonical: "/projects" },
+  openGraph: {
+    title: "Réalisations et projets Mysoft",
+    description:
+      "Découvrez les projets et réalisations technologiques de Mysoft.",
+    url: "https://www.mysoft-inc.com/projects",
+    siteName: "Mysoft",
+    locale: "fr_CD",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Réalisations et projets Mysoft",
+    description:
+      "Découvrez les projets et réalisations technologiques de Mysoft.",
+  },
 };
 
 export default async function ProjectsPage() {

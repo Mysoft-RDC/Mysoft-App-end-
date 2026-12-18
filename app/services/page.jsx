@@ -91,6 +91,28 @@ const process = [
   },
 ];
 
+export const metadata = {
+  title: "Nos services",
+  description:
+    "Découvrez les services numériques de Mysoft : développement sur mesure, données, automatisation, formation et conseil.",
+  alternates: { canonical: "/services" },
+  openGraph: {
+    title: "Nos services | Mysoft",
+    description:
+      "Développement sur mesure, données, automatisation, formation et conseil pour accompagner vos projets numériques.",
+    url: "https://www.mysoft-inc.com/services",
+    siteName: "Mysoft",
+    locale: "fr_CD",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Nos services | Mysoft",
+    description:
+      "Des services numériques pour accompagner vos projets et votre transformation.",
+  },
+};
+
 export default async function ServicesPage() {
   const published = await fetchPublished(api.services.listPublished);
   const services = published.length > 0

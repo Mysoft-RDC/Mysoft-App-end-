@@ -29,6 +29,22 @@ export const metadata = {
   title: "Nos solutions",
   description:
     "Découvrez les solutions développées par Mysoft pour répondre à des besoins concrets grâce à la technologie.",
+  alternates: { canonical: "/solutions" },
+  openGraph: {
+    title: "Nos solutions Mysoft",
+    description:
+      "Découvrez les solutions développées par Mysoft pour répondre à des besoins concrets grâce à la technologie.",
+    url: "https://www.mysoft-inc.com/solutions",
+    siteName: "Mysoft",
+    locale: "fr_CD",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Nos solutions Mysoft",
+    description:
+      "Des solutions technologiques développées par Mysoft pour répondre à des besoins concrets.",
+  },
 };
 
 

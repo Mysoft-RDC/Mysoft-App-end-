@@ -8,9 +8,25 @@ import Trust from "@/components/Trust";
 import FinalCTA from "@/components/FinalCTA";
 
 export const metadata = {
-  title: "Solutions technologiques",
+  title: "Mysoft Accueil",
   description:
     "Mysoft conçoit des solutions technologiques et accompagne les organisations dans leur transformation numérique.",
+  alternates: { canonical: "/" },
+  openGraph: {
+    title: "Mysoft — Solutions technologiques",
+    description:
+      "Mysoft conçoit des solutions technologiques et accompagne les organisations dans leur transformation numérique.",
+    url: "https://www.mysoft-inc.com",
+    siteName: "Mysoft",
+    locale: "fr_CD",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Mysoft — Solutions technologiques",
+    description:
+      "Des solutions technologiques pour accompagner la transformation numérique.",
+  },
 };
 
 // Le contenu (services, projets) vient de Convex : page rendue à chaque visite.

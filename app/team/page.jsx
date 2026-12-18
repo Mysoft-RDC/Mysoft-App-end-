@@ -81,11 +81,30 @@ function PersonCard({ person, founder = false }) {
     </div>
   );
 }
+
+
 export const metadata = {
-  title: "Notre équipe",
+  title: "Notre équipe | Mysoft",
   description:
-    "Découvrez l'équipe de Mysoft et les différents profils qui participent au développement de ses projets et solutions.",
-};
+    "Découvrez l'équipe de Mysoft et les profils qui développent ses solutions.",
+  alternates: { canonical: "https://www.mysoft-inc.com/team" },
+  openGraph: {
+    title: "Notre équipe | Mysoft",
+    description:
+      "Les personnes derrière Mysoft : développement, sécurité, design et marketing.",
+    url: "https://www.mysoft-inc.com/team",
+    siteName: "Mysoft",
+    locale: "fr_CD",
+    type: "website",
+    images: ["/og/team.png"],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Notre équipe | Mysoft",
+    description: "Les personnes derrière Mysoft.",
+    images: ["/og/team.png"],
+  },
+}
 
 export default async function TeamPage() {
   const published = await fetchPublished(api.team.listPublished);

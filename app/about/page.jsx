@@ -59,6 +59,22 @@ export const metadata = {
   title: "À propos de Mysoft",
   description:
     "Découvrez l'histoire, la mission, la vision et les valeurs de Mysoft, startup technologique basée à Kinshasa.",
+  alternates: { canonical: "/about" },
+  openGraph: {
+    title: "À propos de Mysoft",
+    description:
+      "Découvrez l'histoire, la mission, la vision et les valeurs de Mysoft, startup technologique basée à Kinshasa.",
+    url: "https://www.mysoft-inc.com/about",
+    siteName: "Mysoft",
+    locale: "fr_CD",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "À propos de Mysoft",
+    description:
+      "Découvrez l'histoire, la mission, la vision et les valeurs de Mysoft.",
+  },
 };
 
 export default function AboutPage() {

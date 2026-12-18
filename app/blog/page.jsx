@@ -71,6 +71,22 @@ export const metadata = {
   title: "Blog",
   description:
     "Retrouvez les actualités, réflexions et contenus de Mysoft autour de la technologie et de la transformation numérique.",
+  alternates: { canonical: "/blog" },
+  openGraph: {
+    title: "Blog Mysoft",
+    description:
+      "Retrouvez les actualités, réflexions et contenus de Mysoft autour de la technologie et de la transformation numérique.",
+    url: "https://www.mysoft-inc.com/blog",
+    siteName: "Mysoft",
+    locale: "fr_CD",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Blog Mysoft",
+    description:
+      "Les actualités, réflexions et contenus de Mysoft autour de la technologie.",
+  },
 };
 
 
